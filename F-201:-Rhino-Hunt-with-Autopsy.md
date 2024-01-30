@@ -37,5 +37,8 @@ Make these selections:
 * In the "5. Add Data Source" page, Click Finish.
 When the data file is imported and processed, in the left pane of Autopsy, expand the containers to see the Images and "Deleted Files", as shown below.
 
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/d308f0e3-f9e7-4e7a-a069-b19ac6037d35)
+
+
 
 
