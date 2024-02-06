@@ -30,7 +30,15 @@
 
 > We found the Jpeg format 
 
-![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/81f2579f-bb36-4628-88bd-ae2c6668fbaf)
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/c6d21c5e-1e71-4aa4-9153-6d89392c2946)
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/c9cbf986-0e8e-40ab-927f-1a973918957a)
+
+> Copy the offset value to Hex Editor
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/04859690-2110-4e8a-a7fe-f17dfed7ed06)
+ 
+> Save the image in jpeg format and retrieve it
 
 
 
