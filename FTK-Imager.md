@@ -28,6 +28,28 @@ CB.SC.P2CYS23012
 
 ![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/c84d2f9e-39a8-497f-b553-7d420b8c1eb3)
 
+> Then the option for creating image destination and format will be visible select accordingly.
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/e021dd73-8cc2-4d77-95a0-0d79b8d2fc8e)
+
+> Give the necessary details
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/2e4f4a41-4778-4b1c-a1a8-6f8a09da8c44)
+
+> Select Image destination 
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/8f547a5b-0d6d-4a03-a7af-034b008b85fe)
+
+> Finally click on Start
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/1285e278-22a4-4066-a91a-319706337b85)
+
+> The image of the physical drive is being created, the process will take some time. 
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/fe14dbe8-3bbd-4c6e-9015-3365e803eb9b)
+
+
+
 
 
 
