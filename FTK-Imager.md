@@ -48,6 +48,28 @@ CB.SC.P2CYS23012
 
 ![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/fe14dbe8-3bbd-4c6e-9015-3365e803eb9b)
 
+> We can see the verified MD5 , SHA values
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/7573dc5d-d6e9-4460-9b69-f905be641c26)
+
+> We can see that the image files are created in the specified folder
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/4542eeab-deb3-47dc-82b5-18732b4e23f2)
+
+> Open FTK imager click on file and image mounting, then select the image you created to mount
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/5b282bb1-e023-4418-be11-881d31010a80)
+
+> Click on Mount
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/17f424c1-2934-43bd-97ad-8ea77675a52b)
+
+> we can see the new copy of the drive created in Read only format
+
+![image](https://github.com/udayk01/Cyber-Forensics/assets/52235763/5911e660-d3fd-41eb-8348-0e614607aead)
+
+
+
 
 
 
